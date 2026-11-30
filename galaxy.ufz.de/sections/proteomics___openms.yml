@@ -6,6 +6,8 @@ tools:
   owner: galaxyp
 - name: openms_assaygeneratormetabo
   owner: galaxyp
+- name: openms_assaygeneratormetabosirius
+  owner: galaxyp
 - name: openms_baselinefilter
   owner: galaxyp
 - name: openms_clustermasstraces
@@ -36,6 +38,8 @@ tools:
   owner: galaxyp
 - name: openms_demeanderize
   owner: galaxyp
+- name: openms_diauditor
+  owner: galaxyp
 - name: openms_digestor
   owner: galaxyp
 - name: openms_digestormotif
@@ -57,6 +61,8 @@ tools:
 - name: openms_featurefinderidentification
   owner: galaxyp
 - name: openms_featurefinderisotopewavelet
+  owner: galaxyp
+- name: openms_featurefinderlfq
   owner: galaxyp
 - name: openms_featurefindermetabo
   owner: galaxyp
@@ -87,6 +93,8 @@ tools:
 - name: openms_fileinfo
   owner: galaxyp
 - name: openms_filemerger
+  owner: galaxyp
+- name: openms_flashdeconv
   owner: galaxyp
 - name: openms_fuzzydiff
   owner: galaxyp
@@ -122,11 +130,17 @@ tools:
   owner: galaxyp
 - name: openms_inclusionexclusionlistcreator
   owner: galaxyp
+- name: openms_iniupdater
+  owner: galaxyp
 - name: openms_inspectadapter
   owner: galaxyp
 - name: openms_internalcalibration
   owner: galaxyp
+- name: openms_ionmobilitybinning
+  owner: galaxyp
 - name: openms_isobaricanalyzer
+  owner: galaxyp
+- name: openms_isobaricworkflow
   owner: galaxyp
 - name: openms_labeledeval
   owner: galaxyp
@@ -174,6 +188,8 @@ tools:
   owner: galaxyp
 - name: openms_mrmtransitiongrouppicker
   owner: galaxyp
+- name: openms_ms1labeledworkflow
+  owner: galaxyp
 - name: openms_msfraggeradapter
   owner: galaxyp
 - name: openms_msgfplusadapter
@@ -202,6 +218,8 @@ tools:
   owner: galaxyp
 - name: openms_openmsdatabasesinfo
   owner: galaxyp
+- name: openms_opennuxl
+  owner: galaxyp
 - name: openms_openpepxl
   owner: galaxyp
 - name: openms_openpepxllf
@@ -218,11 +236,19 @@ tools:
   owner: galaxyp
 - name: openms_openswathdiaprescoring
   owner: galaxyp
+- name: openms_openswathexport
+  owner: galaxyp
 - name: openms_openswathfeaturexmltotsv
   owner: galaxyp
 - name: openms_openswathfilesplitter
   owner: galaxyp
+- name: openms_openswathinfer
+  owner: galaxyp
 - name: openms_openswathmzmlfilecacher
+  owner: galaxyp
+- name: openms_openswathpeakmapextractor
+  owner: galaxyp
+- name: openms_openswathpercolatorscoring
   owner: galaxyp
 - name: openms_openswathrewritetofeaturexml
   owner: galaxyp
@@ -230,7 +256,13 @@ tools:
   owner: galaxyp
 - name: openms_openswathworkflow
   owner: galaxyp
+- name: openms_parquetconverter
+  owner: galaxyp
+- name: openms_parquetdiff
+  owner: galaxyp
 - name: openms_peakpickerhires
+  owner: galaxyp
+- name: openms_peakpickerim
   owner: galaxyp
 - name: openms_peakpickeriterative
   owner: galaxyp
@@ -248,11 +280,15 @@ tools:
   owner: galaxyp
 - name: openms_precursormasscorrector
   owner: galaxyp
+- name: openms_prose
+  owner: galaxyp
 - name: openms_proteininference
   owner: galaxyp
 - name: openms_proteinquantifier
   owner: galaxyp
 - name: openms_proteinresolver
+  owner: galaxyp
+- name: openms_proteomicslfq
   owner: galaxyp
 - name: openms_psmfeatureextractor
   owner: galaxyp
@@ -275,6 +311,8 @@ tools:
 - name: openms_qcshrinker
   owner: galaxyp
 - name: openms_qualitycontrol
+  owner: galaxyp
+- name: openms_resampler
   owner: galaxyp
 - name: openms_rnadigestor
   owner: galaxyp
@@ -301,6 +339,8 @@ tools:
 - name: openms_simplesearchengine
   owner: galaxyp
 - name: openms_siriusadapter
+  owner: galaxyp
+- name: openms_siriusexport
   owner: galaxyp
 - name: openms_speclibcreator
   owner: galaxyp
@@ -342,7 +382,11 @@ tools:
   owner: galaxyp
 - name: openms_transformationevaluation
   owner: galaxyp
+- name: openms_transitionlistevidencefilter
+  owner: galaxyp
 - name: openms_triqlerconverter
+  owner: galaxyp
+- name: openms_unipeff
   owner: galaxyp
 - name: openms_xfdr
   owner: galaxyp
