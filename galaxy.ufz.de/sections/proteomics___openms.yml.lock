@@ -28,6 +28,12 @@ tools:
   - f3ec820189ca
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
+- name: openms_assaygeneratormetabosirius
+  owner: galaxyp
+  revisions:
+  - b7324dcfdf86
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
 - name: openms_baselinefilter
   owner: galaxyp
   revisions:
@@ -168,6 +174,12 @@ tools:
   - d45d3394c1c9
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
+- name: openms_diauditor
+  owner: galaxyp
+  revisions:
+  - 38fbab3e0dfa
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
 - name: openms_digestor
   owner: galaxyp
   revisions:
@@ -273,6 +285,12 @@ tools:
   - 832c471f0d31
   - b3881e7a2990
   - ef542d31cf5c
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
+- name: openms_featurefinderlfq
+  owner: galaxyp
+  revisions:
+  - c779f5750242
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
 - name: openms_featurefindermetabo
@@ -416,6 +434,12 @@ tools:
   - 0643576e7f51
   - 92352a475eed
   - b2fc8da99bcc
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
+- name: openms_flashdeconv
+  owner: galaxyp
+  revisions:
+  - aa737463a236
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
 - name: openms_fuzzydiff
@@ -580,6 +604,12 @@ tools:
   - dafcc84d1190
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
+- name: openms_iniupdater
+  owner: galaxyp
+  revisions:
+  - 32f8196c59bc
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
 - name: openms_inspectadapter
   owner: galaxyp
   revisions:
@@ -597,6 +627,12 @@ tools:
   - f75fb96bb742
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
+- name: openms_ionmobilitybinning
+  owner: galaxyp
+  revisions:
+  - c2ad0bac56f7
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
 - name: openms_isobaricanalyzer
   owner: galaxyp
   revisions:
@@ -605,6 +641,12 @@ tools:
   - 4555b2965a82
   - 6eb4a1a41639
   - e306864ec5b1
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
+- name: openms_isobaricworkflow
+  owner: galaxyp
+  revisions:
+  - 0264798cd993
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
 - name: openms_labeledeval
@@ -822,6 +864,12 @@ tools:
   - e0e2265fd2d6
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
+- name: openms_ms1labeledworkflow
+  owner: galaxyp
+  revisions:
+  - 79e2336e1eaf
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
 - name: openms_msfraggeradapter
   owner: galaxyp
   revisions:
@@ -948,6 +996,12 @@ tools:
   - ea9291282c0f
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
+- name: openms_opennuxl
+  owner: galaxyp
+  revisions:
+  - 0c39159b671e
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
 - name: openms_openpepxl
   owner: galaxyp
   revisions:
@@ -1025,6 +1079,12 @@ tools:
   - d4396637b9f5
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
+- name: openms_openswathexport
+  owner: galaxyp
+  revisions:
+  - 980a0645dd34
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
 - name: openms_openswathfeaturexmltotsv
   owner: galaxyp
   revisions:
@@ -1045,6 +1105,12 @@ tools:
   - feb421396b40
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
+- name: openms_openswathinfer
+  owner: galaxyp
+  revisions:
+  - a6d466390dd4
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
 - name: openms_openswathmzmlfilecacher
   owner: galaxyp
   revisions:
@@ -1053,6 +1119,18 @@ tools:
   - f82b320ceb90
   - f9ed7e074900
   - fe39f583c19a
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
+- name: openms_openswathpeakmapextractor
+  owner: galaxyp
+  revisions:
+  - feee0c946834
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
+- name: openms_openswathpercolatorscoring
+  owner: galaxyp
+  revisions:
+  - 2cce0c7d25c0
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
 - name: openms_openswathrewritetofeaturexml
@@ -1085,6 +1163,18 @@ tools:
   - ec4490c65f95
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
+- name: openms_parquetconverter
+  owner: galaxyp
+  revisions:
+  - 6639e38d223e
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
+- name: openms_parquetdiff
+  owner: galaxyp
+  revisions:
+  - c7a4d05f9a2d
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
 - name: openms_peakpickerhires
   owner: galaxyp
   revisions:
@@ -1092,6 +1182,12 @@ tools:
   - 401f500aae50
   - 6b01678ec2fc
   - decc397c3b7e
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
+- name: openms_peakpickerim
+  owner: galaxyp
+  revisions:
+  - 43cecc646794
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
 - name: openms_peakpickeriterative
@@ -1169,6 +1265,12 @@ tools:
   - e93ae0125dde
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
+- name: openms_prose
+  owner: galaxyp
+  revisions:
+  - 20e8652aed82
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
 - name: openms_proteininference
   owner: galaxyp
   revisions:
@@ -1196,6 +1298,12 @@ tools:
   - 851f7c252d66
   - c2612cb89529
   - f7ef238cc21e
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
+- name: openms_proteomicslfq
+  owner: galaxyp
+  revisions:
+  - 88dc3dbdcaed
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
 - name: openms_psmfeatureextractor
@@ -1300,6 +1408,12 @@ tools:
   - 6d9cd32c941b
   - bd210b86fb5d
   - ea02cc72f0b9
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
+- name: openms_resampler
+  owner: galaxyp
+  revisions:
+  - 50c0849683c3
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
 - name: openms_rnadigestor
@@ -1420,6 +1534,12 @@ tools:
   - 5f87757577cc
   - b7505ec60b7d
   - d784e23cc91c
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
+- name: openms_siriusexport
+  owner: galaxyp
+  revisions:
+  - 7f0a3b17b106
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
 - name: openms_speclibcreator
@@ -1616,11 +1736,23 @@ tools:
   - 995b0943817a
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
+- name: openms_transitionlistevidencefilter
+  owner: galaxyp
+  revisions:
+  - 64360f9f4400
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
 - name: openms_triqlerconverter
   owner: galaxyp
   revisions:
   - f9675543622a
   - fb0ebc6f97f3
+  tool_panel_section_id: proteomics___openms
+  tool_panel_section_label: Proteomics - OpenMS
+- name: openms_unipeff
+  owner: galaxyp
+  revisions:
+  - a5ad66ae8f9f
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
 - name: openms_xfdr
