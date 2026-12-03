@@ -69,6 +69,7 @@ tools:
   revisions:
   - 67cbd80b83f5
   - a9ff3d0184b8
+  - aea40f9ccf39
   tool_panel_section_id: sequence_analysis___stacks
   tool_panel_section_label: Sequence Analysis - Stacks
 - name: stacks_refmap

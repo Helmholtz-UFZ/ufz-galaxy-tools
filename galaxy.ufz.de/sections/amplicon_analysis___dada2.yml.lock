@@ -45,6 +45,7 @@ tools:
   owner: iuc
   revisions:
   - 00e0347751b1
+  - 23b2d398b1af
   - 23fc35093b11
   - 6be249bfd55b
   - 777f9846c56d
@@ -91,6 +92,7 @@ tools:
   - aab8af79110e
   - ab69311d2da2
   - bfd62e881837
+  - d37ad8920437
   - d49e0de76bf5
   - e96bbb9e24ea
   - ebd632e95aae
@@ -119,6 +121,7 @@ tools:
   revisions:
   - 8f6cb375b725
   - a0f0952933e4
+  - df8d8ab55644
   tool_panel_section_id: amplicon_analysis___dada2
   tool_panel_section_label: Amplicon Analysis - dada2
 - name: dada2_plotcomplexity

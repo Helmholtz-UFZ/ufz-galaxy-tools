@@ -306,6 +306,7 @@ tools:
   - 9b649b18712a
   - cd082173c04b
   - dc3826bfc1ed
+  - e771a9a57a04
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
 - name: mothur_count_seqs
@@ -588,6 +589,7 @@ tools:
 - name: mothur_heatmap_bin
   owner: iuc
   revisions:
+  - 29c31fe039f5
   - 35a719cd08da
   - 7b6f0d67b542
   - 83d3c6dba0b1
@@ -875,6 +877,7 @@ tools:
   - 693fbc55f70e
   - 844b22e17a4a
   - 87f9cf90550f
+  - a20cda8859c9
   - f9326e93f5c3
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
@@ -922,6 +925,7 @@ tools:
 - name: mothur_pcoa
   owner: iuc
   revisions:
+  - 0c36455aa8dc
   - 40b0d8eb3725
   - 485e149a8aba
   - 5936db9dc6ac
@@ -979,6 +983,7 @@ tools:
   - 487977c2c586
   - 7c3df0f11815
   - b0de4a37543e
+  - d01d0f1bbbe9
   - e8d5596c1d98
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
@@ -1231,6 +1236,7 @@ tools:
   - 2344ed181ae6
   - 3600fa8985ed
   - 72be09dfd803
+  - 76febd1bac96
   - f65dab794627
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
@@ -1247,6 +1253,7 @@ tools:
 - name: mothur_taxonomy_to_krona
   owner: iuc
   revisions:
+  - 599a975715e3
   - a97107cc4c93
   - d99e32352788
   - db30eb96ea23
