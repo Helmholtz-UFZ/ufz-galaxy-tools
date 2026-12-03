@@ -84,6 +84,7 @@ tools:
   revisions:
   - 04bb8bb7c198
   - 4f52fcfd1a47
+  - 7145282890c9
   - 9871104ea630
   - d83aa367a381
   tool_panel_section_id: assembly___trinity

@@ -124,6 +124,7 @@ tools:
   owner: iuc
   revisions:
   - 854b7c026a7e
+  - afa3ed793282
   tool_panel_section_id: sequence_analysis
   tool_panel_section_label: Sequence Analysis
 - name: diamond
