@@ -192,6 +192,8 @@ tools:
   owner: ufz
 - name: phi_toolkit_report
   owner: ufz
+- name: recentrifuge
+  owner: iuc
 - name: semibin
   owner: iuc
 - name: semibin_bin
