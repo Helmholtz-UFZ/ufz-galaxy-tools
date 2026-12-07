@@ -20,6 +20,9 @@ tools:
   owner: galaxy-australia
 - name: plasclass
   owner: iuc
+- name: mob_suite
+  owner: nml
+- name: prodigal
 - name: prodigal
   owner: iuc
 - name: recap_prok_module3
