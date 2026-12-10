@@ -847,6 +847,12 @@ tools:
   - cbd58ca70eac
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
+- name: metguild
+  owner: ufz
+  revisions:
+  - 2ea6b00a6969
+  tool_panel_section_id: metagenomics
+  tool_panel_section_label: Metagenomics
 - name: phabox_cherry
   owner: ufz
   revisions:
