@@ -172,6 +172,8 @@ tools:
   owner: iuc
 - name: metawrapmg_binning
   owner: galaxy-australia
+- name: metguild
+  owner: ufz
 - name: phabox_cherry
   owner: ufz
 - name: phabox_contamination
