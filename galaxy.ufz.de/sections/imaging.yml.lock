@@ -9,6 +9,7 @@ tools:
   - 2ee04d2ebdcf
   - 50fa6150e340
   - 699a5e9146b3
+  - fbbce5797b62
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
 - name: 2d_feature_extraction
@@ -17,6 +18,7 @@ tools:
   - 519fad2c552a
   - 5bc8cdc17fd0
   - 6a2b26c297a4
+  - a0e858fbc33e
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
 - name: 2d_filter_segmentation_by_features
@@ -32,6 +34,7 @@ tools:
   revisions:
   - 70316d792fc9
   - 99e0ef91ea5e
+  - a0fcfa70972e
   - b1c2c210813c
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
@@ -41,6 +44,7 @@ tools:
   - 1b7e67168732
   - 59e9798010ce
   - d51310ab328a
+  - d6b86121783c
   - dba87c4b32d3
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
@@ -80,6 +84,7 @@ tools:
 - name: bioformats2raw
   owner: imgteam
   revisions:
+  - 2e5ee1a6aa65
   - 51ff1667c499
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
@@ -302,6 +307,7 @@ tools:
   owner: imgteam
   revisions:
   - 81b246085378
+  - 9dc2604377d5
   - e438d87ef91a
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging

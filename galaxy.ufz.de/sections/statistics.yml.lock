@@ -6,6 +6,7 @@ tools:
   owner: iuc
   revisions:
   - 4e25e18415c0
+  - 9d932a8123f5
   - f28678233baf
   tool_panel_section_id: statistics
   tool_panel_section_label: Statistics
@@ -53,6 +54,7 @@ tools:
   - 83c573f2e73c
   - 99ace6c1ff57
   - a363ba287b88
+  - ac35afe595d4
   - c0b740d23adc
   - cfb0595f9842
   - e4790edb4299

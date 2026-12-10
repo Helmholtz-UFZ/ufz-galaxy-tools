@@ -41,6 +41,7 @@ tools:
   - ad5ab22ffe24
   - afdbc7fcce70
   - b9822370f843
+  - fb4ffa126d56
   tool_panel_section_id: sequence_analysis___stacks2
   tool_panel_section_label: Sequence Analysis - Stacks2
 - name: stacks2_gstacks
@@ -61,6 +62,7 @@ tools:
   owner: iuc
   revisions:
   - 1544278c272e
+  - 273520a5728b
   - 38c9f9a680f0
   - 7d9aa0dc2d59
   - 8a55d29c8fcf
@@ -76,6 +78,7 @@ tools:
   - 564c33e5c3e3
   - 6fba323a242d
   - 7b881f5f5ad5
+  - 868f23b8657d
   - 887cf585cafc
   - 94025494f95d
   - 9a44832748c5

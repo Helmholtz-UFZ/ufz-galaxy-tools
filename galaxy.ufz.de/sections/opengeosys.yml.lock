@@ -5,6 +5,7 @@ tools:
 - name: msh2vtu
   owner: ufz
   revisions:
+  - 5d2930d47aa5
   - be04ecda594e
   tool_panel_section_id: opengeosys
   tool_panel_section_label: OpenGeoSys
@@ -30,6 +31,7 @@ tools:
   owner: ufz
   revisions:
   - 3e3794ac4fab
+  - d10a17195f46
   tool_panel_section_id: opengeosys
   tool_panel_section_label: OpenGeoSys
 - name: ogs_appendlinesalongpolyline
@@ -132,6 +134,7 @@ tools:
   owner: ufz
   revisions:
   - 99d999e2e8dc
+  - e2dd2e2995ef
   tool_panel_section_id: opengeosys
   tool_panel_section_label: OpenGeoSys
 - name: ogs_extractmaterials
@@ -143,6 +146,7 @@ tools:
 - name: ogs_extractsurface
   owner: ufz
   revisions:
+  - 5d334bf7d5d5
   - ce5e86dfb37c
   tool_panel_section_id: opengeosys
   tool_panel_section_label: OpenGeoSys
@@ -168,6 +172,7 @@ tools:
   owner: ufz
   revisions:
   - 4e31c396004d
+  - c8b6b224f039
   tool_panel_section_id: opengeosys
   tool_panel_section_label: OpenGeoSys
 - name: ogs_geometrytogmshgeo
@@ -197,6 +202,7 @@ tools:
 - name: ogs_identifysubdomains
   owner: ufz
   revisions:
+  - 50c86f99c037
   - 690f7f0431b0
   tool_panel_section_id: opengeosys
   tool_panel_section_label: OpenGeoSys
@@ -335,6 +341,7 @@ tools:
 - name: ogs_simulation
   owner: ufz
   revisions:
+  - 4470ffb3810e
   - ce3d848dff57
   tool_panel_section_id: opengeosys
   tool_panel_section_label: OpenGeoSys
@@ -354,6 +361,7 @@ tools:
   owner: ufz
   revisions:
   - 068822846f48
+  - fe035135c003
   tool_panel_section_id: opengeosys
   tool_panel_section_label: OpenGeoSys
 - name: yaml2vtu

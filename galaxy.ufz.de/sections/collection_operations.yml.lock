@@ -8,6 +8,7 @@ tools:
   - 3284b72eef56
   - 8061668d0868
   - 8a19efbd2178
+  - d6f7793dc789
   tool_panel_section_id: collection_operations
   tool_panel_section_label: Collection Operations
 - name: collapse_collections

@@ -70,6 +70,7 @@ tools:
 - name: busco
   owner: iuc
   revisions:
+  - 4443b4dda2e9
   - 4e70d88adf2f
   - c5a90fa4b8dd
   - cc217867028e
@@ -408,6 +409,7 @@ tools:
   - 1233363389c1
   - 4de39704d423
   - 8e649f27aa0d
+  - 915a96a29550
   - a65296ffb4a0
   - aaefa93c2dd2
   - bf28a8cff401
@@ -431,6 +433,7 @@ tools:
   owner: iuc
   revisions:
   - 507d59b036c5
+  - 56c8992e77a9
   - 7075b7a5441b
   - 8621b220c13e
   tool_panel_section_id: sequence_analysis
@@ -475,6 +478,7 @@ tools:
   - 146b508457e8
   - 59d308975e63
   - 6d5c8a6ceea0
+  - c07811cb662d
   - cfe8742b704e
   - d0a2e0a9c853
   - eaa563bd535a

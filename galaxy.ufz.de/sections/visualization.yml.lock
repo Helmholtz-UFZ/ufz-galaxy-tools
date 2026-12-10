@@ -5,6 +5,7 @@ tools:
 - name: bandage
   owner: iuc
   revisions:
+  - 4e0e492c941c
   - 86ec2f06de3c
   - ddddce450736
   tool_panel_section_id: visualization

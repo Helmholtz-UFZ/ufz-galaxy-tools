@@ -25,6 +25,7 @@ tools:
   revisions:
   - 1bd61efeff47
   - 40cde06ae34a
+  - 8cb86eb7dac1
   - be3df81c0353
   tool_panel_section_id: sequence_analysis___stacks
   tool_panel_section_label: Sequence Analysis - Stacks
@@ -42,6 +43,7 @@ tools:
   revisions:
   - 46f061f3cfeb
   - 62a4b8e5e139
+  - 8f727d4a0e43
   - ccadf9b291cd
   tool_panel_section_id: sequence_analysis___stacks
   tool_panel_section_label: Sequence Analysis - Stacks
@@ -76,6 +78,7 @@ tools:
   owner: iuc
   revisions:
   - 1ba1185929c1
+  - 38d6bd8124fc
   - 8b6f471264f0
   - d7a482f44e08
   tool_panel_section_id: sequence_analysis___stacks
@@ -86,6 +89,7 @@ tools:
   - 33e11cb7d404
   - 3e43e51b3c3b
   - 8479d9a67998
+  - ac0f18b54356
   tool_panel_section_id: sequence_analysis___stacks
   tool_panel_section_label: Sequence Analysis - Stacks
 - name: stacks_sstacks
@@ -99,6 +103,7 @@ tools:
 - name: stacks_stats
   owner: iuc
   revisions:
+  - 44ba5bc4734b
   - 93b16407d6e9
   - a0c52b82b9d3
   tool_panel_section_id: sequence_analysis___stacks
