@@ -100,6 +100,7 @@ tools:
   - 3d93dd18d9f8
   - 3dd49be3f7d3
   - 467486f1c568
+  - 66e6787bdab8
   - 862943c10425
   - 94b6bea727ae
   - 97255f6fdf7e
@@ -137,6 +138,7 @@ tools:
   - 771554c05a0b
   - 835d5ebf270d
   - 898b67846b47
+  - 9770a4dcedcc
   - b9aaed85cbd1
   - d94aff5ee623
   tool_panel_section_id: fastq_manipulation

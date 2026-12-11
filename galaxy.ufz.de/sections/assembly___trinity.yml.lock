@@ -17,6 +17,7 @@ tools:
   revisions:
   - 08326e2e82f1
   - 81a4697677e7
+  - 8b7448d99b7d
   - ba3720d7e68b
   - d6a479fd4281
   tool_panel_section_id: assembly___trinity
@@ -37,6 +38,7 @@ tools:
   - 34a018cbee9c
   - 3cdcd5753218
   - 870ac06dff8e
+  - 9fa50484098c
   - b1e9a0355166
   tool_panel_section_id: assembly___trinity
   tool_panel_section_label: Assembly - Trinity
@@ -45,6 +47,7 @@ tools:
   revisions:
   - 05ab8d5e04a2
   - 2b6c0d041b6f
+  - 3e4ece31dd05
   - 65e7dea767ea
   - 6fa08f46db8c
   - d40101d3a2af
@@ -67,6 +70,7 @@ tools:
   - 460090d15f6f
   - 7c7fbf13aadd
   - d80f0f1d6c9d
+  - ff5c4df05bee
   tool_panel_section_id: assembly___trinity
   tool_panel_section_label: Assembly - Trinity
 - name: trinity_run_de_analysis

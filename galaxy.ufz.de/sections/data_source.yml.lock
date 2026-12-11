@@ -37,6 +37,7 @@ tools:
   revisions:
   - 4b794652dcdc
   - cbd605a24336
+  - e6b7e0cbe25e
   - f92941d1a85e
   tool_panel_section_id: data_source
   tool_panel_section_label: Data Source
@@ -45,6 +46,7 @@ tools:
   revisions:
   - 03a801ded645
   - 067dcb71f976
+  - 0734d971d74f
   - 0f3b3813b6ae
   - 18eed8fa7f23
   - 198c75abbf55
@@ -75,6 +77,7 @@ tools:
 - name: sra_tools
   owner: iuc
   revisions:
+  - 281a608c78fb
   - 2b2eb47e8e84
   - 4317d3cb6cba
   - 516a54ddf218

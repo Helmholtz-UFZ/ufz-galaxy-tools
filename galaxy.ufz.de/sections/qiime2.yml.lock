@@ -2236,6 +2236,7 @@ tools:
 - name: qiime_extract_viz
   owner: iuc
   revisions:
+  - ca143ab67357
   - f1605d46cb42
   tool_panel_section_id: qiime2
   tool_panel_section_label: Qiime2

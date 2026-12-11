@@ -7,6 +7,7 @@ tools:
   revisions:
   - 2f47a294ef49
   - 6034c3f3ecf0
+  - dbff7bb80ed8
   tool_panel_section_id: amplicon_analysis
   tool_panel_section_label: Amplicon Analysis
 - name: picrust2_hsp
@@ -15,12 +16,14 @@ tools:
   - 3b133b8d578a
   - 6eafc1e01a8c
   - 84d4390cbd3a
+  - 916c904ce5b4
   tool_panel_section_id: amplicon_analysis
   tool_panel_section_label: Amplicon Analysis
 - name: picrust2_metagenome_pipeline
   owner: iuc
   revisions:
   - 415cb5d91168
+  - 4aaf5d77cf8e
   - 709adbfcf308
   tool_panel_section_id: amplicon_analysis
   tool_panel_section_label: Amplicon Analysis
@@ -31,11 +34,13 @@ tools:
   - 80c3d1d9559e
   - f53beb324696
   - fc95788aff90
+  - fe4e5e601f14
   tool_panel_section_id: amplicon_analysis
   tool_panel_section_label: Amplicon Analysis
 - name: picrust2_pipeline
   owner: iuc
   revisions:
+  - 2e9121c80f6a
   - 323e5669975a
   - 540aedfc81c7
   - d6bb2e3febda
@@ -44,6 +49,7 @@ tools:
 - name: picrust2_place_seqs
   owner: iuc
   revisions:
+  - 2d01dd57e39d
   - 680fb3eb574c
   - 73b56418e7f4
   tool_panel_section_id: amplicon_analysis
@@ -53,6 +59,7 @@ tools:
   revisions:
   - 677f3c8db525
   - 881f2faa5fe7
+  - dcb46e05dab9
   tool_panel_section_id: amplicon_analysis
   tool_panel_section_label: Amplicon Analysis
 - name: picrust_categorize

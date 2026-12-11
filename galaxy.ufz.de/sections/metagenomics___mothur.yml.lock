@@ -226,6 +226,7 @@ tools:
   - 983ff3800d7f
   - 9bae6b20ed44
   - a649d3ca67b7
+  - b2f4e5d28381
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
 - name: mothur_cluster_fragments
@@ -236,6 +237,7 @@ tools:
   - 7b96c990a457
   - 8b264016325d
   - 978cdd9b48d3
+  - a5a84532ea1d
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
 - name: mothur_cluster_split
@@ -243,6 +245,7 @@ tools:
   revisions:
   - 19f45bdbffd9
   - 1b7fd1678230
+  - 804f10bca5c8
   - a29ac7993cb0
   - a9924d4f538f
   - bd4efcfd7076
@@ -254,6 +257,7 @@ tools:
   - 21a043c3ae00
   - 44d5c9ba72e6
   - 63a2908bbf88
+  - ac7c6a890469
   - fd3fedbebdab
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
@@ -284,6 +288,7 @@ tools:
   - 0e05f58541d0
   - 353091f7b470
   - 3baa35ecb030
+  - 438911a1b318
   - f83d1ed69978
   - ffdcb7942343
   tool_panel_section_id: metagenomics___mothur
@@ -294,6 +299,7 @@ tools:
   - 03b02c255008
   - 1ba1fe2a0438
   - 456cf87a12a6
+  - 46a3c9bb1409
   - b030bd08117b
   - c02dedb66a7c
   tool_panel_section_id: metagenomics___mothur
@@ -315,6 +321,7 @@ tools:
   - 1335e4e9ff91
   - 59a962f57cb5
   - 7a6f9c899221
+  - 988dd8a6a643
   - ecbd9ed733e6
   - ffee46220ddd
   tool_panel_section_id: metagenomics___mothur
@@ -325,12 +332,14 @@ tools:
   - 16f6d606521a
   - 319884cd49a3
   - 57fba40a8d96
+  - 90e634f65152
   - f77103eb118a
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
 - name: mothur_degap_seqs
   owner: iuc
   revisions:
+  - 1672f6be9795
   - 2393ecc7387c
   - 466fced21ffa
   - 6f08af23888a
@@ -460,6 +469,7 @@ tools:
   - 03af14e245fb
   - 1ce4fb8667ea
   - 24afaa6eef0b
+  - ccf561067548
   - e4d70a26c19f
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
@@ -469,6 +479,7 @@ tools:
   - 188cd6885748
   - 7f479eedd900
   - 80b791e2a7bd
+  - 9199f35aa534
   - d8409b4a2aec
   - ee13e5a4f9f3
   tool_panel_section_id: metagenomics___mothur
@@ -487,6 +498,7 @@ tools:
 - name: mothur_get_mimarkspackage
   owner: iuc
   revisions:
+  - 0083e9dce0eb
   - 045e955794a0
   - 2d19319f528a
   - 6dbc31423c24
@@ -496,6 +508,7 @@ tools:
 - name: mothur_get_otulabels
   owner: iuc
   revisions:
+  - 4ae1a030a86d
   - 56b4c4b3ce7c
   - e9aadc113784
   - fbd1d5bf02bf
@@ -508,6 +521,7 @@ tools:
   - 7336ec17a0c1
   - 85f75125d861
   - afc85bfc0542
+  - bb5c69415b59
   - f0cf508cdc98
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
@@ -525,6 +539,7 @@ tools:
   owner: iuc
   revisions:
   - 02a60af9ef9e
+  - 035be7906753
   - 3f68e8e700c9
   - 404ccaa1a0e8
   - 8a67e60260ca
@@ -554,6 +569,7 @@ tools:
 - name: mothur_get_sabund
   owner: iuc
   revisions:
+  - 0c487ac45b23
   - 73eb41b03dfd
   - 83f90884fc60
   - a41ba5f5f6b8
@@ -563,6 +579,7 @@ tools:
 - name: mothur_get_seqs
   owner: iuc
   revisions:
+  - 59b850a088af
   - 8b8c7cf6738c
   - 9cefa4fac685
   - c8b640a7aea1
@@ -574,6 +591,7 @@ tools:
   owner: iuc
   revisions:
   - 67faa6dacbae
+  - 7ba25d8c5aca
   - a441bf009014
   - a7bdcce99f75
   - ea2e9c5e62b9
@@ -647,6 +665,7 @@ tools:
   - 1e4687170395
   - 26f3f283be0c
   - 45a78bb8819d
+  - 4b29258db98b
   - 6050c5fade6a
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
@@ -654,6 +673,7 @@ tools:
   owner: iuc
   revisions:
   - 1c8906cc1ddd
+  - 523de3cdec7e
   - 6e895dd848e8
   - 8c46f6755aa5
   - bb8a0eec1872
@@ -706,6 +726,7 @@ tools:
 - name: mothur_make_fastq
   owner: iuc
   revisions:
+  - 0de0656e4960
   - 116b264475aa
   - 1684157db3c1
   - 4287ded138de
@@ -717,6 +738,7 @@ tools:
   owner: iuc
   revisions:
   - 182b471ed56b
+  - 33db2589db15
   - 37af7f0540e5
   - 622a080b1204
   - 8c964d119da8
@@ -738,6 +760,7 @@ tools:
   - 23c1af22331b
   - 9a074f55579e
   - a33258dc5bf8
+  - c76239821908
   - d37e471d5601
   - f338c64b09c1
   tool_panel_section_id: metagenomics___mothur
@@ -749,6 +772,7 @@ tools:
   - 60f0853e33f3
   - 6198a97688b9
   - 83dabeeadb55
+  - c843ae82c304
   - d0967ae326be
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
@@ -756,6 +780,7 @@ tools:
   owner: iuc
   revisions:
   - 88fa82b36a72
+  - 8f1ff98e3ce8
   - af308fb84f7c
   - bf608ff56ecf
   - d21f004a8e1d
@@ -765,6 +790,7 @@ tools:
   owner: iuc
   revisions:
   - 228f08a29eec
+  - 9047997faa39
   - b0f1e033e18d
   - bcc475f1af4a
   - d1a9a6260101
@@ -775,6 +801,7 @@ tools:
   owner: iuc
   revisions:
   - 6e3d1e4c9786
+  - ad823354b686
   - d5610390efaa
   - f8ab9e204188
   tool_panel_section_id: metagenomics___mothur
@@ -783,6 +810,7 @@ tools:
   owner: iuc
   revisions:
   - 21a9274337f5
+  - 3580cdd96a39
   - 50bb0fff369e
   - 7bd37d6decd9
   - a70b25374a23
@@ -813,6 +841,7 @@ tools:
 - name: mothur_merge_taxsummary
   owner: iuc
   revisions:
+  - 1dac2f923ca7
   - 3a2ee62cb710
   - 4179d7e70ec9
   - 733bfc5872b1
@@ -825,6 +854,7 @@ tools:
   - 19836a38dc20
   - 2c6b550bcabb
   - '526310931966'
+  - 54750300280a
   - fe9f4a0d61d3
   - feb408da0143
   tool_panel_section_id: metagenomics___mothur
@@ -854,6 +884,7 @@ tools:
 - name: mothur_normalize_shared
   owner: iuc
   revisions:
+  - 10178bdd6d28
   - 202b57ce62e6
   - 5e94c135ef00
   - 7f003a097b79
@@ -867,6 +898,7 @@ tools:
   - 7cfe3ddd183a
   - a02117aa58a5
   - a2511c40e7b8
+  - c61375c014b9
   - dabea3f6fe8d
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
@@ -919,6 +951,7 @@ tools:
   - 46689a444f2b
   - 603163b87d66
   - 74d1b765843b
+  - 7b53214626db
   - b931ab1fb5da
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
@@ -960,6 +993,7 @@ tools:
   revisions:
   - 4d219b4dfd6a
   - 551a2d9c0aa7
+  - 633e1673aa4a
   - e18d25fb125e
   - e6ecdb693d0c
   - f9c8180cd0f2
@@ -1001,6 +1035,7 @@ tools:
 - name: mothur_rarefaction_single
   owner: iuc
   revisions:
+  - 26dff07f95ce
   - 47264675a4ea
   - 62bf570a8a7d
   - af521db77c56
@@ -1023,6 +1058,7 @@ tools:
   revisions:
   - 3fac82ad3f01
   - 498dc0671d9e
+  - 7e119e16cb77
   - 883531ab9dbc
   - bbef0f523231
   tool_panel_section_id: metagenomics___mothur
@@ -1034,6 +1070,7 @@ tools:
   - 314aa8545c0b
   - 35665dcf7f18
   - 947faa8b3205
+  - e6290eeb5ce2
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
 - name: mothur_remove_otulabels
@@ -1051,6 +1088,7 @@ tools:
   owner: iuc
   revisions:
   - 0e73681a7cdc
+  - 1153fd88c575
   - 2a833eb1005c
   - 38c03ac3d622
   - 54a802d68a78
@@ -1073,6 +1111,7 @@ tools:
   revisions:
   - 008f62670efc
   - 5097ac2cbfc3
+  - 94b068f7352c
   - d38f2ac5db71
   - ddb260638d53
   - eec15ff2d3c9
@@ -1085,6 +1124,7 @@ tools:
   - 3e153c67fbcd
   - 583af69719db
   - ba2b321b6b64
+  - eed489dde742
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
 - name: mothur_reverse_seqs
@@ -1102,6 +1142,7 @@ tools:
   revisions:
   - 26f2e9e96c94
   - 63b74bfc8052
+  - 6dd3eeadd07d
   - 8743aecd26a9
   - a136fc12b26a
   tool_panel_section_id: metagenomics___mothur
@@ -1124,6 +1165,7 @@ tools:
   - 2851c368b879
   - 29fa3670faa5
   - 5a7674ac2c59
+  - bb4e80264355
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
 - name: mothur_sffinfo
@@ -1144,12 +1186,14 @@ tools:
   - aebe4d85e503
   - af840f3c860e
   - bc6ba6638443
+  - cfa79ffbed36
   - dfaf60f40e94
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
 - name: mothur_shhh_seqs
   owner: iuc
   revisions:
+  - 55638d820634
   - 60d8636adf3e
   - aa189387c19c
   - c7e60f5aadcb
@@ -1171,6 +1215,7 @@ tools:
 - name: mothur_split_abund
   owner: iuc
   revisions:
+  - 5ff52a3c8355
   - 89ea0c05c058
   - cd7b11709aa9
   - ede016062913
@@ -1194,6 +1239,7 @@ tools:
   revisions:
   - 0f4dfa0332e8
   - 67cb43432196
+  - dfd9c0f08c48
   - e866e31f6da3
   - fbf595958c38
   tool_panel_section_id: metagenomics___mothur
@@ -1226,6 +1272,7 @@ tools:
   - 50751118a506
   - 545234c1d925
   - 81df36f90a1b
+  - 82a88fa71aff
   - 8e74259d96c3
   - d9ae7becbcb7
   tool_panel_section_id: metagenomics___mothur
@@ -1268,6 +1315,7 @@ tools:
   - 43e2715e98c9
   - 8bca555fbcaf
   - af2b5be87d4f
+  - b0c939ffedb0
   tool_panel_section_id: metagenomics___mothur
   tool_panel_section_label: Metagenomics - mothur
 - name: mothur_trim_flows
@@ -1326,6 +1374,7 @@ tools:
   revisions:
   - 200defe4c42b
   - 4db54b1c1d83
+  - 711a7ecb3bc3
   - c60f511110e7
   - cc4a296dd5d0
   tool_panel_section_id: metagenomics___mothur

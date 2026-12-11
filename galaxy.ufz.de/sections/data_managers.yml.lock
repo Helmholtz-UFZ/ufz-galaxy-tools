@@ -143,6 +143,7 @@ tools:
   revisions:
   - 6136ac58acab
   - 8ef19ca5d289
+  - 9347b0ea9264
   - 9bf515b77ff5
   tool_panel_section_id: data_managers
   tool_panel_section_label: Data Managers
@@ -151,6 +152,7 @@ tools:
   revisions:
   - 4e3bbaa0b70f
   - 803cef749306
+  - a9e277918026
   tool_panel_section_id: data_managers
   tool_panel_section_label: Data Managers
 - name: data_manager_fetch_plasmidfinder
@@ -174,6 +176,7 @@ tools:
   - 3248e43703e7
   - 3a3cb74b3f6e
   - 3b1d503c6260
+  - 64be9bba44f4
   - 750d902de22c
   - b2a92f75fda8
   - df84aaed4769
@@ -201,6 +204,7 @@ tools:
   owner: iuc
   revisions:
   - 19bbd19b74b3
+  - 1bbd6bb2a166
   - 81aa3846c4ea
   - 87febc68b45b
   - fea85c467896
@@ -219,6 +223,7 @@ tools:
   - 2c22b676ec46
   - 2c61c30a57e7
   - 4ba60cb14cb0
+  - 8185fd6449d9
   - 9c43baa60906
   - a88f077f1994
   - d8dc037e3c13
@@ -284,6 +289,7 @@ tools:
   - 334bd61d216d
   - 6521d8d6dbdf
   - 9645eb4a0ee2
+  - b5a3d843e7ed
   tool_panel_section_id: data_managers
   tool_panel_section_label: Data Managers
 - name: virsorter_build_database
