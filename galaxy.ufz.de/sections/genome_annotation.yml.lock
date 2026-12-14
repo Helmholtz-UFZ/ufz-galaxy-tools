@@ -50,6 +50,30 @@ tools:
   - 74810db257cc
   tool_panel_section_id: genome_annotation
   tool_panel_section_label: Genome Annotation
+- name: mob_suite
+  owner: nml
+  revisions:
+  - '179497074102'
+  tool_panel_section_id: genome_annotation
+  tool_panel_section_label: Genome Annotation
+- name: pharokka
+  owner: iuc
+  revisions:
+  - 2f40d2ccb0eb
+  tool_panel_section_id: genome_annotation
+  tool_panel_section_label: Genome Annotation
+- name: phastest
+  owner: galaxy-australia
+  revisions:
+  - cb06960a0eba
+  tool_panel_section_id: genome_annotation
+  tool_panel_section_label: Genome Annotation
+- name: plasclass
+  owner: iuc
+  revisions:
+  - 8a97b4648968
+  tool_panel_section_id: genome_annotation
+  tool_panel_section_label: Genome Annotation
 - name: prodigal
   owner: iuc
   revisions:
