@@ -23,7 +23,6 @@ tools:
 - name: mob_suite
   owner: nml
 - name: prodigal
-- name: prodigal
   owner: iuc
 - name: recap_prok_module3
   owner: ufz
