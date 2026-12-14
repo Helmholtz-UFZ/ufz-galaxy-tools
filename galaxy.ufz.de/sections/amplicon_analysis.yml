@@ -1,5 +1,9 @@
 tool_panel_section_label: Amplicon Analysis
 tools:
+- name: hvrlocator_fasta
+  owner: ufz
+- name: hvrlocator_fastq
+  owner: ufz
 - name: picrust2_add_descriptions
   owner: iuc
 - name: picrust2_hsp
