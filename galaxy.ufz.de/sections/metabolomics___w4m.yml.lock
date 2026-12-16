@@ -66,6 +66,7 @@ tools:
   owner: ethevenot
   revisions:
   - b6a6b4cc932a
+  - c2336d0d7e7c
   - e7c5811ec12f
   - f19a3307db9b
   tool_panel_section_id: metabolomics___w4m
@@ -115,6 +116,7 @@ tools:
   - 35b6fe4d481c
   - 6de175c1f6ef
   - 788a4bac4a11
+  - 7a5044dc5312
   - 7faf9b2d83f6
   - 86a20118e743
   - d7a7ef786fbe
@@ -204,6 +206,7 @@ tools:
   revisions:
   - 26d77e9ceb49
   - 3bc94c3abb28
+  - 3eef3a08dc31
   - 564d6ab0cf18
   - 999f9db0ca2c
   - a8d866a71ba1
@@ -223,6 +226,7 @@ tools:
   - 4c8507667cd6
   - 71572faf938e
   - 761913919c21
+  - 9058994d714f
   - a151d2cf27fb
   - d45a786cbc40
   - fe4002ac5193
@@ -232,6 +236,7 @@ tools:
   owner: lecorguille
   revisions:
   - 090cf284d9ff
+  - 20f8fc2ed3c4
   - 39797c768bba
   - 3a5204f14fff
   - 58b5a4b6e1da
@@ -247,6 +252,7 @@ tools:
   revisions:
   - 024974037c4e
   - 0cab69429e1e
+  - 1676f41f5201
   - 271c9d5f0d10
   - 8846a03995d3
   - 9291271ec4d9
@@ -264,6 +270,7 @@ tools:
   - 7faadba7c625
   - 8242376d9f35
   - aa252eec9229
+  - aab4629eae48
   - ba20f926a460
   - c914743e3f2f
   - d2b82d89f848
@@ -280,6 +287,7 @@ tools:
   - 444e3ed135e3
   - 4c757d1ba7b4
   - 773aea6651d2
+  - 93874049fd5e
   - a5347d57899f
   - acc0a4a366c1
   - acc66e5c23d7
@@ -297,6 +305,7 @@ tools:
   - 6550698fe60f
   - 734dfb2af03a
   - 793f87231d49
+  - 8f9ddc80b992
   - 9eebe9690ced
   - b02d1992a43a
   - eb15a3841da4

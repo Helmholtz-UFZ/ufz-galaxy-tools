@@ -126,6 +126,7 @@ tools:
   revisions:
   - 46f13a609b3e
   - 4ea32e46b2d6
+  - cd9dfe647c4a
   - cdab04a1d1d7
   - e13c7bc91c63
   tool_panel_section_id: metabolomics
@@ -135,6 +136,7 @@ tools:
   revisions:
   - 090b33a9981c
   - 20f8ebc3a391
+  - 674ee5645f3a
   - 6c2798bce3eb
   - e3bcb4877939
   tool_panel_section_id: metabolomics
