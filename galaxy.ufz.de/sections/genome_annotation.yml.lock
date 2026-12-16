@@ -84,6 +84,7 @@ tools:
   owner: ufz
   revisions:
   - 8981199939ad
+  - 9ddc657bab84
   - e75ebe45e94c
   tool_panel_section_id: genome_annotation
   tool_panel_section_label: Genome Annotation
@@ -91,29 +92,34 @@ tools:
   owner: ufz
   revisions:
   - 24fd7d1ff235
+  - 2febfd6b8267
   tool_panel_section_id: genome_annotation
   tool_panel_section_label: Genome Annotation
 - name: recap_prok_module4_antismash_analysis
   owner: ufz
   revisions:
+  - 3559808c064a
   - 7eaca634aff4
   tool_panel_section_id: genome_annotation
   tool_panel_section_label: Genome Annotation
 - name: recap_prok_module4_functional_comparison
   owner: ufz
   revisions:
+  - 5b214fdc8fb7
   - b371a01ec858
   tool_panel_section_id: genome_annotation
   tool_panel_section_label: Genome Annotation
 - name: recap_prok_module4_genbank
   owner: ufz
   revisions:
+  - 4906af25ab15
   - 4e5bbace5880
   tool_panel_section_id: genome_annotation
   tool_panel_section_label: Genome Annotation
 - name: recap_prok_module4_hypothetical_comparison
   owner: ufz
   revisions:
+  - 7fa8f17b14c3
   - b40fe83012e2
   tool_panel_section_id: genome_annotation
   tool_panel_section_label: Genome Annotation
@@ -121,5 +127,6 @@ tools:
   owner: ufz
   revisions:
   - 4c207b9cb19a
+  - 89d6c9bc1fd6
   tool_panel_section_id: genome_annotation
   tool_panel_section_label: Genome Annotation

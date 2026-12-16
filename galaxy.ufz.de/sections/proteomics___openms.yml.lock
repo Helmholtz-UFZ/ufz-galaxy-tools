@@ -435,6 +435,7 @@ tools:
   - 8b6336c903ef
   - 9939af9b0ea3
   - 9b7977080f6d
+  - e396ecee2c3d
   - efd9d9e7fd2c
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
@@ -540,6 +541,7 @@ tools:
   owner: galaxyp
   revisions:
   - 3fb82584edfd
+  - 5c901e09d346
   - 5e9c35b8d194
   - 6772d71b9150
   - 7d0eb300f360
@@ -1011,6 +1013,7 @@ tools:
   - 748dfbdf2201
   - 821974b68e01
   - 8305661da921
+  - 9fb41961cad6
   - c679f920716e
   - ee860980edc6
   tool_panel_section_id: proteomics___openms
@@ -1245,6 +1248,7 @@ tools:
 - name: openms_openswathworkflow
   owner: galaxyp
   revisions:
+  - 1ef3da87eea5
   - 2aebe58de46e
   - 4a7b96835140
   - 887be35bc42e
@@ -1408,6 +1412,7 @@ tools:
   revisions:
   - 064ff75dd79c
   - 28828e8d9045
+  - 2e1951e63cce
   - 3787addbb8e1
   - 63fea23042c4
   - c68cd6e1d3dc
@@ -1825,6 +1830,7 @@ tools:
   - 1b03536aa3c9
   - 9020199dba0a
   - b5de4c3efbdd
+  - ce1a1a78dcf7
   - d063e2fe4ba4
   - edecdee7bcab
   tool_panel_section_id: proteomics___openms

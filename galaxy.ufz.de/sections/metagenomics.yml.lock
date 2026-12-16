@@ -365,6 +365,7 @@ tools:
   owner: iuc
   revisions:
   - 0a3caad1554a
+  - 2168984584b5
   - 2c6f204ae1b9
   - 30d4702cdba6
   - 372361b7e1fd
@@ -381,6 +382,7 @@ tools:
   revisions:
   - 02a3a550751a
   - 0ae93aa4f8fe
+  - 2a780211e10e
   - 76b57044069d
   - 8165eab19456
   - 81ada02ffe46
@@ -967,6 +969,7 @@ tools:
   revisions:
   - 05e819a6ad33
   - 0689d28fecdf
+  - 764a077e97c9
   - afee33334a63
   - bcb50c148f4b
   - fdb13ee4be38
@@ -979,6 +982,7 @@ tools:
   - 552cfc6ed475
   - 8317c7dc6407
   - 8428eb03a349
+  - 8b054494336b
   - b5a4fe78028c
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
@@ -988,6 +992,7 @@ tools:
   - 2c7ed948eeed
   - 5e8ea336ead1
   - a72b974c98a2
+  - b36a0b32caa4
   - c72b50829c03
   - df699bc58313
   tool_panel_section_id: metagenomics
@@ -999,6 +1004,7 @@ tools:
   - 25690785d69d
   - 416bfa61b640
   - a490494875c7
+  - c34c60fc8364
   - fd17362def4f
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
@@ -1007,6 +1013,7 @@ tools:
   revisions:
   - 1d060adc8057
   - 40ffba87bbcf
+  - 5005f0ab1591
   - 517069eeb0d5
   - 86a178be0780
   - 8ba0c2edf3f3
@@ -1019,6 +1026,7 @@ tools:
   - 191a3a14a7f1
   - 3215ab8a94de
   - '487368001920'
+  - 747593e083eb
   - 8cff6eaec767
   tool_panel_section_id: metagenomics
   tool_panel_section_label: Metagenomics
