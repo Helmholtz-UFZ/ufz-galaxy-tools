@@ -50,6 +50,12 @@ tools:
   - 74810db257cc
   tool_panel_section_id: genome_annotation
   tool_panel_section_label: Genome Annotation
+- name: liftoff
+  owner: iuc
+  revisions:
+  - 3693aa025049
+  tool_panel_section_id: genome_annotation
+  tool_panel_section_label: Genome Annotation
 - name: mob_suite
   owner: nml
   revisions:
