@@ -7,6 +7,7 @@ tools:
   revisions:
   - 71e221c4906c
   - 9294e401b70a
+  - 9ac4ec9f29aa
   - a7953d17b4ff
   - dd4979c23e35
   tool_panel_section_id: annotation
