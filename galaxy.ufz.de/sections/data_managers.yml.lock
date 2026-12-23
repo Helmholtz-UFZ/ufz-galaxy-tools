@@ -47,6 +47,7 @@ tools:
   owner: iuc
   revisions:
   - 174a754bd3b6
+  - 43a51d7cbbcb
   tool_panel_section_id: data_managers
   tool_panel_section_label: Data Managers
 - name: data_manager_build_kraken2_database
@@ -61,6 +62,7 @@ tools:
   - 8367be242f35
   - 8c533e19b697
   - 90b4d4f0a3a4
+  - d63f044acc6d
   - e4b4837f06f5
   - e9ee4d074d5d
   - ed1518ce2237
@@ -104,6 +106,7 @@ tools:
   owner: rplanel
   revisions:
   - 0b381b7b315a
+  - 0e0f59781542
   - 3db8a2c12869
   - 46528ab18f85
   - 502208b90cfe
