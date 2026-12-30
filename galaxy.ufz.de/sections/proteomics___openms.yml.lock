@@ -558,6 +558,7 @@ tools:
   - a5d785af0ad8
   - ca799a7246e7
   - f08c0b980c03
+  - fa1e6643b646
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
 - name: openms_idmapper
@@ -576,6 +577,7 @@ tools:
   revisions:
   - 0819fd9da302
   - 3750c20d0d50
+  - 4581ae664fed
   - 585f8235da7e
   - b889cb83a9e1
   - f918cb7aefd5
@@ -699,6 +701,7 @@ tools:
   owner: galaxyp
   revisions:
   - 0264798cd993
+  - 2856a17d21c0
   tool_panel_section_id: proteomics___openms
   tool_panel_section_label: Proteomics - OpenMS
 - name: openms_labeledeval
@@ -1415,6 +1418,7 @@ tools:
   - 2e1951e63cce
   - 3787addbb8e1
   - 63fea23042c4
+  - 8b4c7041d671
   - c68cd6e1d3dc
   - db2f53435366
   tool_panel_section_id: proteomics___openms
